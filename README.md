@@ -1,0 +1,2 @@
+# EcoRouter
+startup 1
